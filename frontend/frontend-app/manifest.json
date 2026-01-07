@@ -1,0 +1,28 @@
+
+{
+  "manifest_version": 3,
+  "name": "Simple Gemini Translator",
+  "version": "1.0",
+  "description": "Plain HTML/JS extension linked to your Spring Boot API.",
+  "action": {
+    "default_popup": "index.html"
+   
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>", 
+    "http://localhost:8080/" 
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"]
+    }
+  ]
+}

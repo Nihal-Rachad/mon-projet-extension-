@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nihal's Translator App</title>
+    <style>
+        body { 
+            width: 300px; 
+            padding: 15px; 
+            font-family: Arial, sans-serif; 
+        }
+        select, button {
+            padding: 8px;
+            margin-bottom: 10px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #1ceb91; 
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #result-box {
+            margin-top: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            min-height: 50px;
+            white-space: pre-wrap;
+            font-size: 14px;
+        }
+        #loading { 
+            display: none; 
+            color: #F4B400; 
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h3>Nihal's Translator App</h3>
+    
+    <select id="language-select">
+        <option value="Moroccan Darija">Moroccan Darija</option>
+        <option value="English">English</option>
+        <option value="Spanish">Spanish</option>
+        <option value="French">French</option>
+        <option value="German">German</option>
+        <option value="Arabic">Arabic</option>
+        <option value="Japanese">Japanese</option>
+        
+    </select>
+    
+    <button id="translate-button">Translate Selected Text</button>
+    
+    <div id="loading">... Translating ...</div>
+    
+    <div id="result-box">Select text on a web page and click the button to see the result here.</div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
