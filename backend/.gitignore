@@ -1,0 +1,6 @@
+# Spring Boot / Java
+/target/
+/*.log
+/.idea
+*.iml
+*.class
